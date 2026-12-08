@@ -10,7 +10,7 @@ public abstract class Persona extends EntidadAuditable {
         actualizarDatosContacto(nombreCompleto, email, telefono, usuarioCreacionId);
     }
 
-    public void actualizarDatosContacto(String nombreCompleto, String email, String telefono, String usuarioModifId) {
+    public final void actualizarDatosContacto(String nombreCompleto, String email, String telefono, String usuarioModifId) {
         if (nombreCompleto == null || nombreCompleto.isBlank()) {
             throw new IllegalArgumentException("El nombre completo es obligatorio.");
         }
