@@ -43,4 +43,7 @@ public class InventarioService {
                 .orElseThrow(() -> new IllegalArgumentException("Medicamento no encontrado: " + normalizado));
     }
 
-    public List<Medic
+        public List<Medicamento> listarMedicamentos() {
+        return List.copyOf(medicamentos);
+    }
+}
